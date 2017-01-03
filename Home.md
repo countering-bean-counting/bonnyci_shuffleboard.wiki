@@ -16,11 +16,10 @@ As someone interested in the BonnyCI project, I know what the team's deliverable
 
 #### Data
 
-#### Correlation to feature
-
-* For now, assume that will be done by label
-* Issues and Pull Requests for each repo
-* unique id, status (open/closed), label, description (checkboxes + checkbox status)
+* Correlation to feature:
+ * For now, assume that will be done by label
+ * Issues and Pull Requests for each repo
+ * unique id, status (open/closed), label, description (checkboxes + checkbox status)
 
 #### Summarize By
 
