@@ -48,10 +48,10 @@ GET /repos/:owner/:repo/issues/comments
 
 GET /repos/:owner/:repo/pulls
 
-* https://api.github.com/repos/BonnyCI/projman/pulls?per_page=100
-* https://api.github.com/repos/BonnyCI/hoist/pulls?per_page=100
-* https://api.github.com/repos/BonnyCI/shuffleboard/pulls?per_page=100
-* https://api.github.com/repos/BonnyCI/ci-plunder/pulls?per_page=100
+* https://api.github.com/repos/BonnyCI/projman/pulls?per_page=100&state=all
+* https://api.github.com/repos/BonnyCI/hoist/pulls?per_page=100&state=all
+* https://api.github.com/repos/BonnyCI/shuffleboard/pulls?per_page=100&state=all
+* https://api.github.com/repos/BonnyCI/ci-plunder/pulls?per_page=100&state=all
 
 ### Pull Request Comments
 
