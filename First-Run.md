@@ -16,6 +16,12 @@ GET /repos/:owner/:repo/milestones
 * https://api.github.com/repos/BonnyCI/shuffleboard/milestones?per_page=100
 * https://api.github.com/repos/BonnyCI/ci-plunder/milestones?per_page=100
 
+### Events
+
+Change the month/year to the one you want to pull from and do it for each month you want. You can also do it by year if you have more than a few months to pull.
+
+https://bigquery.cloud.google.com:443/savedquery/787787545662:70a23fc8af8f4253bcf7f8151685c71f
+
 ### Commits
 
 GET /repos/:owner/:repo/git/commits
