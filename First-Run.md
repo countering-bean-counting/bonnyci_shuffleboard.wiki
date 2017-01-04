@@ -22,6 +22,7 @@ GET /repos/:owner/:repo/git/commits
 
 * https://api.github.com/repos/BonnyCI/projman/commits?per_page=100
 * https://api.github.com/repos/BonnyCI/hoist/commits?per_page=100
+ * https://api.github.com/repos/BonnyCI/hoist/commits?per_page=100&page=6"
 * https://api.github.com/repos/BonnyCI/shuffleboard/commits?per_page=100
 * https://api.github.com/repos/BonnyCI/ci-plunder/commits?per_page=100
 
