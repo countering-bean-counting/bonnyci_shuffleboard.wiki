@@ -6,6 +6,7 @@ GET /repos/:owner/:repo/labels
 * https://api.github.com/repos/BonnyCI/hoist/labels?per_page=100
 * https://api.github.com/repos/BonnyCI/shuffleboard/labels?per_page=100
 * https://api.github.com/repos/BonnyCI/ci-plunder/labels?per_page=100
+* https://api.github.com/repos/BonnyCI/zuul/labels?per_page=100
 
 ### Milestones
 
